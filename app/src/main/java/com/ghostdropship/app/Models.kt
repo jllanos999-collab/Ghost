@@ -1,7 +1,7 @@
 package com.ghostdropship.app
 
 enum class Provider(val label: String, val models: List<String>) {
-    GEMINI("Gemini", listOf("gemini-2.5-flash", "gemini-2.5-pro")),
+    GEMINI("Gemini", listOf("gemini-4-hydrogen", "gemini-3.5-flash-lite")),
     CLAUDE("Claude", listOf("claude-sonnet-5-5", "claude-haiku-5-5", "claude-opus-5-5"));
 
     val defaultModel: String get() = models.first()
