@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">GhostDropship</string>
+    <string name="accessibility_description">Permite a GhostDropship leer la pantalla y realizar toques, deslizamientos y escritura para ejecutar las tareas que tú le indiques.</string>
+</resources>
